@@ -2,7 +2,7 @@
 
 Baseline: seasonal naive (same week last year).
 Model: Ridge regression on lag/Fourier/holiday/trend features,
-recursive multi-step forecasting per store.
+direct (not recursive) multi-step forecasting per store, trained in log space.
 """
 from __future__ import annotations
 
